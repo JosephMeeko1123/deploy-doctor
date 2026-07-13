@@ -1,8 +1,10 @@
-# Deploy Doctor proof fixture
+# Deploy Doctor: React/Vite/Node cutover proof
 
-A dependency-free, local proof artifact for a focused React/Vite/Node
-production cutover review. It scans six failure classes that repeatedly block
-otherwise-finished applications:
+A dependency-free proof of a focused React/Vite/Node production-cutover
+diagnostic. It catches configuration failures that often leave an otherwise
+finished application working locally but broken on its target host.
+
+The proof scans six failure classes:
 
 1. required environment names missing from the documented contract;
 2. credential-like values committed in deployable `.env` files;
@@ -14,6 +16,19 @@ otherwise-finished applications:
 The repository contains a deliberately broken fixture and a corrected fixture.
 No hosting account, production credential, DNS record, database, or external
 service is used.
+
+## Need one cutover blocker diagnosed?
+
+[Open a public, sanitized fit check](https://github.com/JosephMeeko1123/deploy-doctor/issues/new?template=fit-check.yml).
+Share only a public URL, expected versus actual behavior, and a sanitized error.
+Never post credentials, customer data, private logs, or repository access in an
+issue. A fit check does not create a contract, payment, or automatic checkout.
+
+The fixed-scope service is **$149 only after fit is confirmed**: one repository,
+one reproducible deployment blocker, the smallest safe patch, regression
+evidence where supported, and concise rollback/handover notes. Live-data
+migrations, account creation, DNS transfer, store review, compromised systems,
+and undefined full deployments are excluded.
 
 ## Run
 
@@ -33,7 +48,7 @@ node bin/deploy-doctor.mjs fixtures/fixed --json
 See [SAMPLE_CUTOVER_REPORT.md](./SAMPLE_CUTOVER_REPORT.md) for the concise
 buyer-facing handoff represented by these fixtures.
 
-## Limits
+## Honest limits
 
 This scanner validates an explicit local deployment contract in `deploy.json`.
 It is proof of a diagnostic method, not a security audit, compliance review, or

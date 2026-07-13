@@ -1,0 +1,56 @@
+name: Sanitized deployment fit check
+description: Ask whether one reproducible React/Vite/Node cutover blocker fits the $149 rescue scope.
+title: "[fit-check] "
+labels: ["fit-check"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Public and sanitized only
+        Do not post credentials, API keys, customer data, private logs, or repository access. This public issue confirms fit only; it does not create a contract, charge, or automatic checkout.
+  - type: input
+    id: public_url
+    attributes:
+      label: Public URL or repository
+      description: Use a public URL, or write “private repository” without sharing access.
+      placeholder: https://example.com or private repository
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Stack and target host
+      placeholder: React + Vite + Node; Render + Netlify
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: Describe the smallest successful production outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Describe the observable failure.
+    validations:
+      required: true
+  - type: textarea
+    id: sanitized_error
+    attributes:
+      label: Sanitized error or failing run
+      description: Remove all secrets, private identifiers, and customer data before pasting.
+      render: shell
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I removed credentials, API keys, customer data, private logs, and repository access.
+          required: true
+        - label: I understand this public issue is only a fit check and creates no charge or contract.
+          required: true
