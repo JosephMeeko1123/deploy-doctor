@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "startCommand": "node server.mjs",
+  "buildOutput": "dist",
+  "requiredEnv": [
+    "API_BASE_URL",
+    "SESSION_SECRET",
+    "PUBLIC_ORIGIN"
+  ],
+  "spaRewrite": true,
+  "corsOrigins": ["https://app.example.test"],
+  "healthPath": "/healthz"
+}

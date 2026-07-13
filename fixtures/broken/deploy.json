@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "startCommand": "node missing-server.mjs",
+  "buildOutput": "build",
+  "requiredEnv": [
+    "API_BASE_URL",
+    "SESSION_SECRET",
+    "PUBLIC_ORIGIN"
+  ],
+  "spaRewrite": false,
+  "corsOrigins": ["*"],
+  "healthPath": "/healthz"
+}
